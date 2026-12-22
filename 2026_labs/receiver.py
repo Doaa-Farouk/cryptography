@@ -12,6 +12,9 @@ with socket.socket() as s:
     s.bind((host, port))
     s.listen()
     print(f"[receiver] listening on {port} in '{mode}' mode")
+    
+    
+    
     while True:
         conn, addr = s.accept()
         with conn:
