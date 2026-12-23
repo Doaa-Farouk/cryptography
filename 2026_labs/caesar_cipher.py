@@ -261,5 +261,3 @@ with open(r"C:\Users\hp\Documents\GitHub\cryptography\2026_labs\secrets.txt", "r
 with open (r"C:\Users\hp\Documents\GitHub\cryptography\2026_labs\encrypted_with_caecer.txt", "w") as file:
     file.write(encrypted_text)
 
-# print(encrypt("welcome", 4))
-# print(decrypt("Aipgsqi", 4))
